@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Snake</title>
+</head>
+<body>
+
+  <button id="startGame">Start Game</button>
+
+  <div id="Gamespeed">
+  <label for="gamespeed">Set game speed:</label>
+
+  <div class="input-unit">
+    <input type="number" id="gamespeed" value="135" min="1" step="1">
+    <span class="unit">ticks/ms</span>
+  </div>
+
+</div>
+
+
+  <div id = "Score">
+    Score : <span id="score">0</span><br>
+    Highscore : <span id="highscore">0</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
