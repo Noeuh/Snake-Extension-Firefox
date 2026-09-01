@@ -7,10 +7,16 @@ body {
 
 html, body {
   width: 200px;
-  height: 200px;
+  height: 125px;
   margin: 0;
   padding: 0;
+  border-radius: 12px;
 }
+
+:root {
+  background: transparent !important;
+}
+
 
 
 canvas {
@@ -37,7 +43,7 @@ label {
 }
 
 button {
-  top: 30px;
+  top: 90px;
   padding: 10px 16px;
   background: #235f25;
   border: none;
@@ -50,7 +56,7 @@ button:hover {
 }
 #startGame {
   position : absolute;
-  top: 5px;
+  top: 15px;
   margin-left: 50px;
   font-weight: bold;
   font-family: 'Calibri';
@@ -59,7 +65,7 @@ button:hover {
 #Gamespeed {
   color: #ffffff;
   background-color: rgba(0, 0, 0, 0.5);
-  margin-top: 50px;
+  margin-top: 75px;
   margin-left: 25px;
   margin-right: 25px;
   font-weight: bold;

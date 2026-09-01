@@ -36,11 +36,11 @@ const ctx = canvas.getContext("2d");
 console.log("snake.js: canvas created");
 
 const headImg = new Image();
-headImg.src = browser.runtime.getURL ? browser.runtime.getURL("assets/head.png") : chrome.runtime.getURL("assets/head.png");
+headImg.src = chrome.runtime.getURL("assets/head.png");
 const bodyImg = new Image();
-bodyImg.src = browser.runtime.getURL ? browser.runtime.getURL("assets/body.png") : chrome.runtime.getURL("assets/body.png");
+bodyImg.src = chrome.runtime.getURL("assets/body.png");
 const fruitImg = new Image();
-fruitImg.src = browser.runtime.getURL ? browser.runtime.getURL("assets/apple.png") : chrome.runtime.getURL("assets/apple.png");
+fruitImg.src = chrome.runtime.getURL("assets/apple.png");
 
 let colsTiles = cols, rowsTiles = rows;
 
@@ -134,7 +134,7 @@ const loop = setInterval(() => {
   if (newX < 0 || newX > maxX || newY < 0 || newY > maxY) {
     highscore = Math.max(highscore, score);
     isGameOver = true;
-    browser.storage.local.set({ snakeScore: score, snakeHighscore: highscore });
+    chrome.storage.local.set({ snakeScore: score, snakeHighscore: highscore });
     return; 
   }
 
@@ -157,7 +157,7 @@ const loop = setInterval(() => {
     if (snake[0].x === snake[i].x && snake[0].y === snake[i].y) {
       highscore = Math.max(highscore, score);
       isGameOver = true;
-      browser.storage.local.set({ snakeScore: score, snakeHighscore: highscore });
+      chrome.storage.local.set({ snakeScore: score, snakeHighscore: highscore });
     }
   }
 
